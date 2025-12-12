@@ -1,4 +1,4 @@
-package org.example;
+package org.mihara.bdp;
 
 import java.io.IOException;
 import java.text.DateFormat;
@@ -15,12 +15,6 @@ import org.apache.hadoop.mapreduce.Mapper;
 import org.apache.hadoop.mapreduce.Reducer;
 import org.apache.hadoop.mapreduce.lib.input.FileInputFormat;
 import org.apache.hadoop.mapreduce.lib.output.FileOutputFormat;
-
-import java.io.IOException;
-import java.text.DateFormat;
-import java.text.SimpleDateFormat;
-import java.util.Calendar;
-import java.util.Date;
 
 public class WeatherAnalysis {
 
